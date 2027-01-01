@@ -1,0 +1,410 @@
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.heading h1 {
+  margin: 6px 0 8px;
+  font-size: clamp(36px, 6vw, 56px);
+  line-height: 1.05;
+}
+
+.heading p {
+  color: var(--petista-muted);
+  line-height: 1.6;
+}
+
+.actionBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.formCard {
+  border: 1px solid var(--petista-line);
+  border-radius: 20px;
+  background: var(--petista-white);
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 8px 24px rgba(36,54,75,.08);
+}
+
+.formHeading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.formHeading h2 {
+  margin: 4px 0 0;
+}
+
+.petForm {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.petForm label {
+  display: grid;
+  gap: 7px;
+  color: var(--petista-navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.breedFields {
+  display: grid;
+  min-width: 0;
+  align-content: start;
+  gap: 7px;
+}
+
+.photoSection {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+  padding: 18px;
+  border: 1px solid rgba(145,191,234,.52);
+  border-radius: 18px;
+  background: linear-gradient(120deg, rgba(145,191,234,.18), var(--petista-ice) 70%);
+}
+
+.photoPreviewFrame {
+  display: grid;
+  width: 180px;
+  aspect-ratio: 1;
+  overflow: hidden;
+  place-items: center;
+  border: 1px solid rgba(214,184,120,.64);
+  border-radius: 24px;
+  background: var(--petista-ice);
+}
+
+.photoPreview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photoIllustration {
+  width: 100%;
+  height: 100%;
+  border: 0 !important;
+  border-radius: 23px !important;
+}
+
+.photoControls {
+  display: grid;
+  min-width: 0;
+  justify-items: start;
+  gap: 12px;
+}
+
+.photoControls h3 {
+  margin: 0;
+  color: var(--petista-navy);
+  font-size: 16px;
+}
+
+.photoControls .fieldHint {
+  margin: 0;
+}
+
+.breedFields > label:first-child {
+  color: var(--petista-navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fieldHint {
+  color: var(--petista-muted);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.petForm input,
+.petForm select,
+.petForm textarea {
+  width: 100%;
+  border: 1px solid var(--petista-line);
+  border-radius: 12px;
+  background: var(--petista-white);
+  color: var(--petista-navy);
+  font: inherit;
+}
+
+.petForm input,
+.petForm select {
+  min-height: 48px;
+  padding: 0 14px;
+}
+
+.petForm textarea {
+  min-height: 128px;
+  padding: 12px 14px;
+  resize: vertical;
+}
+
+.petForm input:focus,
+.petForm select:focus,
+.petForm textarea:focus {
+  border-color: var(--petista-blue);
+  outline: 2px solid rgba(145, 191, 234, .4);
+  outline-offset: 1px;
+}
+
+.petForm input:hover:not(:disabled),
+.petForm select:hover:not(:disabled),
+.petForm textarea:hover:not(:disabled) {
+  border-color: rgba(145,191,234,.82);
+}
+
+.petForm input:disabled,
+.petForm select:disabled,
+.petForm textarea:disabled {
+  background: var(--petista-ice);
+  color: var(--petista-muted);
+  cursor: not-allowed;
+}
+
+.fullField {
+  grid-column: 1 / -1;
+}
+
+.formActions,
+.cardActions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.formActions {
+  grid-column: 1 / -1;
+  justify-content: flex-end;
+}
+
+.cardActions {
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid var(--petista-line);
+}
+
+.deleteButton {
+  min-height: 48px;
+  border: 1px solid rgba(145, 191, 234, .65);
+  border-radius: 999px;
+  padding: 0 22px;
+  background: var(--petista-white);
+  color: var(--petista-navy);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.deleteButton:disabled {
+  cursor: not-allowed;
+  opacity: .6;
+}
+
+.successMessage,
+.errorMessage {
+  border-radius: 12px;
+  padding: 12px 14px;
+  margin: 0 0 18px;
+}
+
+.successMessage {
+  color: var(--petista-navy);
+  background: rgba(145, 191, 234, .18);
+}
+
+.errorMessage {
+  color: var(--petista-navy);
+  background: var(--petista-ice);
+  border: 1px solid var(--petista-line);
+}
+
+.eyebrow {
+  color: var(--petista-navy);
+  font-weight: 700;
+  letter-spacing: .08em;
+  margin: 0;
+}
+
+.petGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.petCard {
+  min-width: 0;
+  border: 1px solid var(--petista-line);
+  border-radius: 22px;
+  background: var(--petista-white);
+  padding: 22px;
+  box-shadow: 0 8px 24px rgba(36,54,75,.08);
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+
+.petCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(145,191,234,.7);
+  box-shadow: 0 13px 28px rgba(36,54,75,.09);
+}
+
+.petHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  margin-bottom: 20px;
+}
+
+.petHeader h2 {
+  overflow-wrap: anywhere;
+  margin: 0 0 4px;
+  font-size: 20px;
+}
+
+.petHeader p {
+  color: var(--petista-muted);
+  margin: 0;
+}
+
+.petAvatar {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: var(--petista-navy);
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.petPhotoAvatar {
+  object-fit: cover;
+}
+
+.petDetails {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.petDetails dt {
+  color: var(--petista-muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.petDetails dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.stateCard {
+  border: 1px solid var(--petista-line);
+  border-radius: 20px;
+  background: var(--petista-white);
+  padding: 56px 24px;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(36,54,75,.08);
+}
+
+.stateCard h2 {
+  margin: 16px 0 8px;
+}
+
+.stateCard p {
+  color: rgba(36,54,75,.7);
+  margin: 0;
+}
+
+.errorCard {
+  border-color: rgba(36, 54, 75, .3);
+}
+
+.errorCard h2 {
+  color: var(--petista-navy);
+}
+
+.emptyIcon {
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto;
+  border-radius: 18px;
+  color: var(--petista-navy);
+  background: rgba(145, 191, 234, .2);
+  font-weight: 800;
+  font-size: 22px;
+}
+
+@media (max-width: 900px) {
+  .petGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .heading {
+    margin-bottom: 24px;
+  }
+
+  .petForm {
+    grid-template-columns: 1fr;
+  }
+
+  .fullField,
+  .formActions {
+    grid-column: auto;
+  }
+
+  .photoSection {
+    grid-template-columns: 1fr;
+  }
+
+  .photoPreviewFrame {
+    width: min(100%, 220px);
+    margin: 0 auto;
+  }
+
+  .photoControls {
+    width: 100%;
+  }
+
+  .formHeading {
+    flex-direction: column;
+  }
+
+  .cardActions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .petGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .petDetails {
+    grid-template-columns: 1fr;
+  }
+
+  .petDetails dd {
+    text-align: left;
+  }
+}

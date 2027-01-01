@@ -1,0 +1,8 @@
+{
+  "name":"@petista/authentication",
+  "version":"0.1.0",
+  "private":true,
+  "type":"module",
+  "exports": {".":"./src/index.ts"},
+  "dependencies":{"@petista/database":"workspace:*","@supabase/supabase-js":"^2.57.4"}
+}

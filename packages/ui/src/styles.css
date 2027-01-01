@@ -1,0 +1,16 @@
+:root {
+  --petista-white:#FFFFFF;
+  --petista-ice:#F4F8FC;
+  --petista-blue:#91BFEA;
+  --petista-gold:#D6B878;
+  --petista-navy:#24364B;
+  --petista-success:#287D61;
+  --petista-warning:#946D20;
+  --petista-error:#B34A4A;
+  --petista-info:#316DA8;
+  --petista-radius-sm:12px;
+  --petista-radius-md:20px;
+  --petista-radius-lg:32px;
+  --petista-shadow-sm:0 8px 24px rgba(36,54,75,.08);
+  --petista-shadow-md:0 24px 60px rgba(36,54,75,.12);
+}

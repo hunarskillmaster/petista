@@ -1,0 +1,5 @@
+import { redirect } from 'next/navigation';
+import { getSessionRoles } from '@petista/authentication';
+import { createServerSupabaseClient } from '@petista/database/server';
+export const dynamic = 'force-dynamic';
+export default async function Dashboard(){const supabase=await createServerSupabaseClient();const {user,roles,error}=await getSessionRoles(supabase);if(error||!user)redirect('/login');if(!roles.includes('provider'))redirect('/');return <main className="container"><header className="nav"><strong className="brand">PETISTA PROVIDER</strong><form action="/auth/sign-out" method="post"><button className="button secondary">Logout</button></form></header><h1>Provider dashboard</h1><p>Authenticated provider workspace placeholder.</p><div className="dashboard-grid"><section className="card"><h2>Today’s appointments</h2><p>Appointment workflows will appear here.</p></section><section className="card"><h2>Booking requests</h2><p>Pending requests will appear here.</p></section><section className="card"><h2>Business overview</h2><p>Performance insights will appear here.</p></section></div></main>}
